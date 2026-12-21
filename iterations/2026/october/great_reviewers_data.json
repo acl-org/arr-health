@@ -1,0 +1,7156 @@
+[
+  {
+    "name": "Barbara Plank",
+    "institution": "Ludwig-Maximilians-Universit\u00e4t M\u00fcnchen",
+    "reviewed": "4",
+    "recognized": "3",
+    "percentage": "75"
+  },
+  {
+    "name": "Gyeongmin Kim",
+    "institution": "Jeju National University",
+    "reviewed": "10",
+    "recognized": "3",
+    "percentage": "30"
+  },
+  {
+    "name": "Haruto Yoshida",
+    "institution": "Tohoku University",
+    "reviewed": "5",
+    "recognized": "3",
+    "percentage": "60"
+  },
+  {
+    "name": "Hieu Man",
+    "institution": "University of Oregon",
+    "reviewed": "9",
+    "recognized": "3",
+    "percentage": "33"
+  },
+  {
+    "name": "Igor Boguslavsky",
+    "institution": "Universidad Polit\u00e9cnica de Madrid, Universidad Polit\u00e9cnica de Madrid",
+    "reviewed": "8",
+    "recognized": "3",
+    "percentage": "37"
+  },
+  {
+    "name": "Jonathan Dunn",
+    "institution": "University of Illinois Urbana-Champaign",
+    "reviewed": "9",
+    "recognized": "3",
+    "percentage": "33"
+  },
+  {
+    "name": "Junhong Liang",
+    "institution": "Mohamed bin Zayed University of Artificial Intelligence",
+    "reviewed": "5",
+    "recognized": "3",
+    "percentage": "60"
+  },
+  {
+    "name": "Kim Gerdes",
+    "institution": "Universit\u00e9 Paris-Saclay",
+    "reviewed": "5",
+    "recognized": "3",
+    "percentage": "60"
+  },
+  {
+    "name": "Vsevolod Kapatsinski",
+    "institution": "University of Oregon",
+    "reviewed": "9",
+    "recognized": "3",
+    "percentage": "33"
+  },
+  {
+    "name": "Xu Shen",
+    "institution": "Michigan State University",
+    "reviewed": "11",
+    "recognized": "3",
+    "percentage": "27"
+  },
+  {
+    "name": "Zijian Zhang",
+    "institution": "Microsoft",
+    "reviewed": "10",
+    "recognized": "3",
+    "percentage": "30"
+  },
+  {
+    "name": "Aaron Mueller",
+    "institution": "Boston University",
+    "reviewed": "8",
+    "recognized": "2",
+    "percentage": "25"
+  },
+  {
+    "name": "Akihiro Tamura",
+    "institution": "Doshisha University",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Alessandro Rozza",
+    "institution": "distributed cognition",
+    "reviewed": "4",
+    "recognized": "2",
+    "percentage": "50"
+  },
+  {
+    "name": "Ameer Saadat-Yazdi",
+    "institution": "INRIA",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Andrew Liu",
+    "institution": "University of Toronto",
+    "reviewed": "8",
+    "recognized": "2",
+    "percentage": "25"
+  },
+  {
+    "name": "Annette Hautli-Janisz",
+    "institution": "Universit\u00e4t Passau",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Anomadarshi Barua",
+    "institution": "George Mason University",
+    "reviewed": "8",
+    "recognized": "2",
+    "percentage": "25"
+  },
+  {
+    "name": "Azadeh Shakery",
+    "institution": "University of Tehran",
+    "reviewed": "9",
+    "recognized": "2",
+    "percentage": "22"
+  },
+  {
+    "name": "Boming Yang",
+    "institution": "The University of Tokyo, The University of Tokyo",
+    "reviewed": "10",
+    "recognized": "2",
+    "percentage": "20"
+  },
+  {
+    "name": "Boxun Li",
+    "institution": "Infinigence-AI",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Bumjin Park",
+    "institution": "Korea Advanced Institute of Science & Technology",
+    "reviewed": "8",
+    "recognized": "2",
+    "percentage": "25"
+  },
+  {
+    "name": "\u00c7a\u011fatay Y\u0131ld\u0131z",
+    "institution": "Eberhard-Karls-Universit\u00e4t T\u00fcbingen",
+    "reviewed": "7",
+    "recognized": "2",
+    "percentage": "28"
+  },
+  {
+    "name": "Guhan Chen",
+    "institution": "Tsinghua University, Tsinghua University",
+    "reviewed": "8",
+    "recognized": "2",
+    "percentage": "25"
+  },
+  {
+    "name": "Chit-Fung Lam",
+    "institution": "University of Oxford",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Clayton T Morrison",
+    "institution": "University of Arizona",
+    "reviewed": "9",
+    "recognized": "2",
+    "percentage": "22"
+  },
+  {
+    "name": "David Carmel",
+    "institution": "Technion - Israel Institute of Technology, Technion",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "David Kacz\u00e9r",
+    "institution": "Rheinische Friedrich-Wilhelms Universit\u00e4t Bonn",
+    "reviewed": "4",
+    "recognized": "2",
+    "percentage": "50"
+  },
+  {
+    "name": "David Kletz",
+    "institution": "Universit\u00e9 Sorbonne Nouvelle",
+    "reviewed": "7",
+    "recognized": "2",
+    "percentage": "28"
+  },
+  {
+    "name": "Defu Lian",
+    "institution": "University of Science and Technology of China",
+    "reviewed": "8",
+    "recognized": "2",
+    "percentage": "25"
+  },
+  {
+    "name": "Dieu-Hien Nguyen",
+    "institution": "Japan Advanced Institute of Science and Technology, Tokyo Institute of Technology",
+    "reviewed": "10",
+    "recognized": "2",
+    "percentage": "20"
+  },
+  {
+    "name": "Donghoon Han",
+    "institution": "Dnotitia Inc.",
+    "reviewed": "10",
+    "recognized": "2",
+    "percentage": "20"
+  },
+  {
+    "name": "Edison Marrese-Taylor",
+    "institution": "InfiniMind",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Elena Golimblevskaia",
+    "institution": "Fraunhofer HHI, Fraunhofer IAIS",
+    "reviewed": "8",
+    "recognized": "2",
+    "percentage": "25"
+  },
+  {
+    "name": "Eugene Jang",
+    "institution": "Northeastern University",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Eunjung Cho",
+    "institution": "ETHZ - ETH Zurich",
+    "reviewed": "8",
+    "recognized": "2",
+    "percentage": "25"
+  },
+  {
+    "name": "Fabio Mercorio",
+    "institution": "University of Milan - Bicocca",
+    "reviewed": "10",
+    "recognized": "2",
+    "percentage": "20"
+  },
+  {
+    "name": "Farah Adeeba",
+    "institution": "Universit\u00e4t Konstanz",
+    "reviewed": "2",
+    "recognized": "2",
+    "percentage": "100"
+  },
+  {
+    "name": "Florian Eichin",
+    "institution": "Ludwig-Maximilians-Universit\u00e4t M\u00fcnchen",
+    "reviewed": "4",
+    "recognized": "2",
+    "percentage": "50"
+  },
+  {
+    "name": "Germans Savcisens",
+    "institution": "Northeastern University",
+    "reviewed": "7",
+    "recognized": "2",
+    "percentage": "28"
+  },
+  {
+    "name": "Gou Tan",
+    "institution": "SUN YAT-SEN UNIVERSITY",
+    "reviewed": "4",
+    "recognized": "2",
+    "percentage": "50"
+  },
+  {
+    "name": "Quanlong Guan",
+    "institution": "Jinan University",
+    "reviewed": "10",
+    "recognized": "2",
+    "percentage": "20"
+  },
+  {
+    "name": "Heming Du",
+    "institution": "The University of Queensland",
+    "reviewed": "2",
+    "recognized": "2",
+    "percentage": "100"
+  },
+  {
+    "name": "Hongzhu Yi",
+    "institution": "University of the Chinese Academy of Sciences",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Jen-tse Huang",
+    "institution": "Johns Hopkins University",
+    "reviewed": "10",
+    "recognized": "2",
+    "percentage": "20"
+  },
+  {
+    "name": "Hubert Niewiadomski",
+    "institution": "Cledar",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Huihan Li",
+    "institution": "University of Southern California",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Hyun-chul Kim",
+    "institution": "Sangmyung University",
+    "reviewed": "8",
+    "recognized": "2",
+    "percentage": "25"
+  },
+  {
+    "name": "Hyuntae Park",
+    "institution": "Korea University",
+    "reviewed": "7",
+    "recognized": "2",
+    "percentage": "28"
+  },
+  {
+    "name": "Jan Strich",
+    "institution": "Universit\u00e4t Hamburg",
+    "reviewed": "4",
+    "recognized": "2",
+    "percentage": "50"
+  },
+  {
+    "name": "Jiaxiang Liu",
+    "institution": "Guangdong Institute of Intelligence Science and Technology, Zhuhai, China",
+    "reviewed": "9",
+    "recognized": "2",
+    "percentage": "22"
+  },
+  {
+    "name": "Jingyu Xiao",
+    "institution": "The Chinese University of Hong Kong",
+    "reviewed": "9",
+    "recognized": "2",
+    "percentage": "22"
+  },
+  {
+    "name": "Jinho Kim",
+    "institution": "Chungnam National University",
+    "reviewed": "7",
+    "recognized": "2",
+    "percentage": "28"
+  },
+  {
+    "name": "Jong Wook Kim",
+    "institution": "Sangmyung University",
+    "reviewed": "10",
+    "recognized": "2",
+    "percentage": "20"
+  },
+  {
+    "name": "Joongmin Shin",
+    "institution": "Korea University",
+    "reviewed": "10",
+    "recognized": "2",
+    "percentage": "20"
+  },
+  {
+    "name": "Jungyeon Lee",
+    "institution": "Hanyang University",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Junjie Wang",
+    "institution": "Tsinghua University",
+    "reviewed": "9",
+    "recognized": "2",
+    "percentage": "22"
+  },
+  {
+    "name": "Junming Cao",
+    "institution": "Huawei Technologies Ltd.",
+    "reviewed": "8",
+    "recognized": "2",
+    "percentage": "25"
+  },
+  {
+    "name": "Justus-Jonas Erker",
+    "institution": "Technische Universit\u00e4t Darmstadt",
+    "reviewed": "3",
+    "recognized": "2",
+    "percentage": "66"
+  },
+  {
+    "name": "Kiran Garimella",
+    "institution": "Rutgers University",
+    "reviewed": "3",
+    "recognized": "2",
+    "percentage": "66"
+  },
+  {
+    "name": "Kyohoon Jin",
+    "institution": "DATUMO",
+    "reviewed": "4",
+    "recognized": "2",
+    "percentage": "50"
+  },
+  {
+    "name": "Laurie Burchell",
+    "institution": "Common Crawl Foundation",
+    "reviewed": "4",
+    "recognized": "2",
+    "percentage": "50"
+  },
+  {
+    "name": "Nam Le Hai",
+    "institution": "Hanoi University of Science and Technology",
+    "reviewed": "7",
+    "recognized": "2",
+    "percentage": "28"
+  },
+  {
+    "name": "Leilani H. Gilpin",
+    "institution": "University of California, Santa Cruz",
+    "reviewed": "6",
+    "recognized": "2",
+    "percentage": "33"
+  },
+  {
+    "name": "Linyang He",
+    "institution": "Columbia University",
+    "reviewed": "10",
+    "recognized": "2",
+    "percentage": "20"
+  },
+  {
+    "name": "Lynn Greschner",
+    "institution": "Otto-Friedrich Universit\u00e4t Bamberg",
+    "reviewed": "4",
+    "recognized": "2",
+    "percentage": "50"
+  },
+  {
+    "name": "Mario Sanz-Guerrero",
+    "institution": "Johannes-Gutenberg Universit\u00e4t Mainz",
+    "reviewed": "9",
+    "recognized": "2",
+    "percentage": "22"
+  },
+  {
+    "name": "Mark Crovella",
+    "institution": "Boston University",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Matti Wiegmann",
+    "institution": "Universit\u00e4t Kassel",
+    "reviewed": "9",
+    "recognized": "2",
+    "percentage": "22"
+  },
+  {
+    "name": "Maximilian Puelma Touzel",
+    "institution": "Mila - Quebec Artificial Intelligence Institute",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Mazal Bethany",
+    "institution": "Peraton Labs",
+    "reviewed": "6",
+    "recognized": "2",
+    "percentage": "33"
+  },
+  {
+    "name": "Md Farhan Ishmam",
+    "institution": "University of Utah",
+    "reviewed": "9",
+    "recognized": "2",
+    "percentage": "22"
+  },
+  {
+    "name": "Mert Inan",
+    "institution": "Amazon",
+    "reviewed": "4",
+    "recognized": "2",
+    "percentage": "50"
+  },
+  {
+    "name": "Monojit Choudhury",
+    "institution": "Mohamed bin Zayed University of Artificial Intelligence",
+    "reviewed": "7",
+    "recognized": "2",
+    "percentage": "28"
+  },
+  {
+    "name": "Munmun De Choudhury",
+    "institution": "Georgia Institute of Technology",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Nuo Chen",
+    "institution": "CMU, Carnegie Mellon University",
+    "reviewed": "10",
+    "recognized": "2",
+    "percentage": "20"
+  },
+  {
+    "name": "Paridhi Maheshwari",
+    "institution": "Amazon",
+    "reviewed": "4",
+    "recognized": "2",
+    "percentage": "50"
+  },
+  {
+    "name": "Polina Tsvilodub",
+    "institution": "Eberhard-Karls-Universit\u00e4t T\u00fcbingen",
+    "reviewed": "9",
+    "recognized": "2",
+    "percentage": "22"
+  },
+  {
+    "name": "Quyen Tran",
+    "institution": "Rutgers University",
+    "reviewed": "8",
+    "recognized": "2",
+    "percentage": "25"
+  },
+  {
+    "name": "Radhika Mamidi",
+    "institution": "International Institute of Information Technology Hyderabad",
+    "reviewed": "8",
+    "recognized": "2",
+    "percentage": "25"
+  },
+  {
+    "name": "Runchu Tian",
+    "institution": "University of North Carolina at Chapel Hill",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Runyu Peng",
+    "institution": "New York University",
+    "reviewed": "8",
+    "recognized": "2",
+    "percentage": "25"
+  },
+  {
+    "name": "Saber Zerhoudi",
+    "institution": "University of Passau",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Samsun Knight",
+    "institution": "University of Toronto",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Sanghee Park",
+    "institution": "Korea Advanced Institute of Science & Technology",
+    "reviewed": "6",
+    "recognized": "2",
+    "percentage": "33"
+  },
+  {
+    "name": "Sejin Kim",
+    "institution": "Chungnam National University",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Seungbae Kim",
+    "institution": "University of South Florida",
+    "reviewed": "6",
+    "recognized": "2",
+    "percentage": "33"
+  },
+  {
+    "name": "Shengxiang Gao",
+    "institution": "Kunming University of Science and Technology",
+    "reviewed": "10",
+    "recognized": "2",
+    "percentage": "20"
+  },
+  {
+    "name": "Siddhesh Milind Pawar",
+    "institution": "Copenhagen University",
+    "reviewed": "8",
+    "recognized": "2",
+    "percentage": "25"
+  },
+  {
+    "name": "Sombit Bose",
+    "institution": "Indian Institute of Technology Kharagpur, ",
+    "reviewed": "10",
+    "recognized": "2",
+    "percentage": "20"
+  },
+  {
+    "name": "Song Lai",
+    "institution": "City University of Hong Kong",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Srishti Gautam",
+    "institution": "Microsoft",
+    "reviewed": "10",
+    "recognized": "2",
+    "percentage": "20"
+  },
+  {
+    "name": "Stephen Meisenbacher",
+    "institution": "Technical University of Munich",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Suraj Tripathi",
+    "institution": "Otter.ai",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Swagatam Das",
+    "institution": "Indian Statistical Institute",
+    "reviewed": "9",
+    "recognized": "2",
+    "percentage": "22"
+  },
+  {
+    "name": "Tianshu Yu",
+    "institution": "Institute of automation, Chinese academy of science, Chinese Academy of Sciences",
+    "reviewed": "6",
+    "recognized": "2",
+    "percentage": "33"
+  },
+  {
+    "name": "Wanli Li",
+    "institution": "Huazhong Agricultural University",
+    "reviewed": "9",
+    "recognized": "2",
+    "percentage": "22"
+  },
+  {
+    "name": "Weihao Xuan",
+    "institution": "The University of Tokyo",
+    "reviewed": "10",
+    "recognized": "2",
+    "percentage": "20"
+  },
+  {
+    "name": "Weiling Li",
+    "institution": "State University of New York at Stony Brook",
+    "reviewed": "6",
+    "recognized": "2",
+    "percentage": "33"
+  },
+  {
+    "name": "Wooyoung Kim",
+    "institution": "Yonsei University",
+    "reviewed": "6",
+    "recognized": "2",
+    "percentage": "33"
+  },
+  {
+    "name": "Xiyun Li",
+    "institution": "Tencent AI Lab",
+    "reviewed": "10",
+    "recognized": "2",
+    "percentage": "20"
+  },
+  {
+    "name": "Xiaojun Wu",
+    "institution": "The Hong Kong University of Science and Technology",
+    "reviewed": "9",
+    "recognized": "2",
+    "percentage": "22"
+  },
+  {
+    "name": "Xiaonan Wang",
+    "institution": "Yonsei University",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Xing Zhang",
+    "institution": "Amazon",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Xiulin Yang",
+    "institution": "Georgetown University",
+    "reviewed": "4",
+    "recognized": "2",
+    "percentage": "50"
+  },
+  {
+    "name": "Yida Xue",
+    "institution": "Zhejiang University",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Xunjian Yin",
+    "institution": "Google",
+    "reviewed": "10",
+    "recognized": "2",
+    "percentage": "20"
+  },
+  {
+    "name": "Yair Allouche",
+    "institution": "International Business Machines",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Yanzhao Wu",
+    "institution": "Florida International University",
+    "reviewed": "9",
+    "recognized": "2",
+    "percentage": "22"
+  },
+  {
+    "name": "Yasir Zaki",
+    "institution": "New York University Abu Dhabi",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Yawei Luo",
+    "institution": "Zhejiang University",
+    "reviewed": "4",
+    "recognized": "2",
+    "percentage": "50"
+  },
+  {
+    "name": "Yewei Song",
+    "institution": "University of Luxemburg",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Yixi Zhou",
+    "institution": "Hong Kong Baptist University",
+    "reviewed": "8",
+    "recognized": "2",
+    "percentage": "25"
+  },
+  {
+    "name": "Yongmei Liu",
+    "institution": "SUN YAT-SEN UNIVERSITY",
+    "reviewed": "4",
+    "recognized": "2",
+    "percentage": "50"
+  },
+  {
+    "name": "Yueru He",
+    "institution": "Columbia University",
+    "reviewed": "9",
+    "recognized": "2",
+    "percentage": "22"
+  },
+  {
+    "name": "Yuling Shi",
+    "institution": "Shanghai Jiao Tong University",
+    "reviewed": "9",
+    "recognized": "2",
+    "percentage": "22"
+  },
+  {
+    "name": "Zhang Zhuocheng",
+    "institution": "Institute of Computing Technology, Chinese Academy of Sciences",
+    "reviewed": "4",
+    "recognized": "2",
+    "percentage": "50"
+  },
+  {
+    "name": "Zhaoheng Huang",
+    "institution": "Alibaba Group",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "ZhengXiao He",
+    "institution": "University of Arizona",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Zhenyu Yu",
+    "institution": "Fudan University",
+    "reviewed": "9",
+    "recognized": "2",
+    "percentage": "22"
+  },
+  {
+    "name": "Zhiqiang Wang",
+    "institution": "NIO",
+    "reviewed": "7",
+    "recognized": "2",
+    "percentage": "28"
+  },
+  {
+    "name": "Zhun Sun",
+    "institution": "Tohoku University",
+    "reviewed": "8",
+    "recognized": "2",
+    "percentage": "25"
+  },
+  {
+    "name": "Zhuojie Wu",
+    "institution": "University of Queensland",
+    "reviewed": "2",
+    "recognized": "2",
+    "percentage": "100"
+  },
+  {
+    "name": "Zilu Tang",
+    "institution": "Boston University, Boston University",
+    "reviewed": "6",
+    "recognized": "2",
+    "percentage": "33"
+  },
+  {
+    "name": "Zlata Kikteva",
+    "institution": "University of Technology Nuremberg",
+    "reviewed": "5",
+    "recognized": "2",
+    "percentage": "40"
+  },
+  {
+    "name": "Abigail O'Neill",
+    "institution": "University of California, Berkeley",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Abid Ali",
+    "institution": "Independent",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Abteen Ebrahimi",
+    "institution": "University of Colorado at Boulder",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Adam Dunn",
+    "institution": "University of Sydney",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Aditi Tiwari",
+    "institution": "University of Illinois at Urbana-Champaign",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Aditya Khan",
+    "institution": "Columbia University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Aditya Sharma",
+    "institution": "Polytechnique Montreal",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Adrian Popescu",
+    "institution": "CEA",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Afsaneh Doryab",
+    "institution": "University of Virginia, Charlottesville",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Agam Goyal",
+    "institution": "University of Illinois at Urbana-Champaign",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Ahmed Elshabrawy",
+    "institution": "Mohamed bin Zayed University of Artificial Intelligence",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Ahmed M. Abdelmoniem",
+    "institution": "Queen Mary, University of London",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Aili Chen",
+    "institution": "Fudan University",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Aimin Zhou",
+    "institution": "Shanghai Innovation Institute",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Aishan Wumaier",
+    "institution": "Xinjiang University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Aizan Zafar",
+    "institution": "Independent",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Akira Sasaki",
+    "institution": "ELYZA, Inc.",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Alex C. Williams",
+    "institution": "Microsoft",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Alexander Xiong",
+    "institution": "University of California, Berkeley",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Amin Ahsan Ali",
+    "institution": "Independent University, Bangladesh",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Amir Ghasemian",
+    "institution": "University of California, Los Angeles",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Amir Lukach",
+    "institution": "University of Haifa",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Amit Seker",
+    "institution": "Bar Ilan University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Amy Xin",
+    "institution": "Tsinghua University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Anarosa Alves Franco Brandao",
+    "institution": "Universidade de S\u00e3o Paulo",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Anastasia Zhukova",
+    "institution": "Georg-August Universit\u00e4t G\u00f6ttingen",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Ander Barrena",
+    "institution": "Universidad del Pa\u00eds Vasco",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Andre Freitas",
+    "institution": "Idiap Research Institute",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Andreas Wendemuth",
+    "institution": "Otto von Guericke University Magdeburg",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Andrey Sakhovskiy",
+    "institution": "SB AI",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Andrianos Michail",
+    "institution": "Department of Computational Linguistics, University of Zurich, University of Zurich",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Anirban Das",
+    "institution": "Capital One",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Anjan Goswami",
+    "institution": "Smartinfer",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Anjiang Wei",
+    "institution": "Google DeepMind",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Anjishnu Mukherjee",
+    "institution": "George Mason University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Anna Glazkova",
+    "institution": "Tyumen State University",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Anton Alekseev",
+    "institution": "Kyrgyz State Technical University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Anton Alexandrov",
+    "institution": "Institute for Computer Science, Artificial Intelligence and Technology",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Antske Fokkens",
+    "institution": "VU University Amsterdam",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Anuj Attri",
+    "institution": "Plaksha University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Anuj Diwan",
+    "institution": "University of Texas at Austin",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "AprilPyone MaungMaung",
+    "institution": "National Institute of Informatics",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Arjun Bhagoji",
+    "institution": "Indian Institute of Technology, Bombay",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Arthur Amalvy",
+    "institution": "Academia Sinica",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Arto Anttila",
+    "institution": "Stanford University",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Arun Sharma",
+    "institution": "University of Minnesota - Twin Cities",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Aryo Pradipta Gema",
+    "institution": "University of Edinburgh, University of Edinburgh",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Ashwini Vaidya",
+    "institution": "Indian Institute of Technology, Delhi",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Atriya Sen",
+    "institution": "Oklahoma State University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Aur\u00e9lie N\u00e9v\u00e9ol",
+    "institution": "LISN-CNRS / Universit\u00e9 Paris Saclay",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Avisha Das",
+    "institution": "Shiv Nadar University Chennai",
+    "reviewed": "6",
+    "recognized": "1",
+    "percentage": "16"
+  },
+  {
+    "name": "Ayana Niwa",
+    "institution": "Mohamed bin Zayed University of Artificial Intelligence",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Bai Li",
+    "institution": "UiPath",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Baoyan Song",
+    "institution": "Liaoning University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Baoyi He",
+    "institution": "Zhejiang University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Barbara Di Eugenio",
+    "institution": "University of Illinois, Chicago",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Barbara McGillivray",
+    "institution": "King's College London, University of London",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Barbara Scalvini",
+    "institution": "Copenhagen University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Bastien Pasdeloup",
+    "institution": "IMT Atlantique",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Behzad Bozorgtabar",
+    "institution": "Aarhus University ",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Bei Xu",
+    "institution": "Nanjing University of Posts and Telecommunications",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Benjamin Lecouteux",
+    "institution": "Universit\u00e9 Grenoble Alpes",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Bilal Taha",
+    "institution": "Carnegie Mellon University",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Bill Noble",
+    "institution": "Massachusetts Institute of Technology",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Binbin Liu",
+    "institution": "Hefei University of Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Bingsen Chen",
+    "institution": "New York University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Binwu Wang",
+    "institution": "University of Science and Technology of China",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Bo Wang",
+    "institution": "Tianjin University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Bo Zeng",
+    "institution": "Alibaba Group",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Boaz Carmeli",
+    "institution": "International Business Machines",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Bonan Zhang",
+    "institution": "City University of Macau",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Boshen Xu",
+    "institution": "Renmin University of China",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Bowei Zou",
+    "institution": "A*STAR",
+    "reviewed": "6",
+    "recognized": "1",
+    "percentage": "16"
+  },
+  {
+    "name": "Boxuan Lyu",
+    "institution": "CyberAgent, Inc.",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Boyan Wang",
+    "institution": "nanjing university",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Boyu Shi",
+    "institution": "Southeast University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Bugeun Kim",
+    "institution": "Chung-Ang University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Byeongho Heo",
+    "institution": "NAVER AI Lab",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Byung-Won On",
+    "institution": "Kunsan National University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Chengkun Cai",
+    "institution": "University College London, University of London",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Chen Chen",
+    "institution": "NVIDIA",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Cairong Zhao",
+    "institution": "Tongji University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Cam-Tu Nguyen",
+    "institution": "Nanjing University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Joel Lu\u00eds Carbonera",
+    "institution": "Universidade Federal do Rio Grande do Sul",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Carlotta Quensel",
+    "institution": "Universit\u00e4t Hannover",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Chahat Raj",
+    "institution": "George Mason University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Chang Yao",
+    "institution": "Beijing Jiaotong University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Changde Du",
+    "institution": "Beijing Zhongguancun Academy",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Changsheng Li",
+    "institution": "Beijing Institute of Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Changshun Wu",
+    "institution": "University of Liverpool",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Chanyoung Park",
+    "institution": "Korea Advanced Institute of Science & Technology",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Chao Zhang",
+    "institution": "Shanxi University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Chen Lyu",
+    "institution": "Shandong Normal University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Cheng-Fu Chou",
+    "institution": "Department of computer science and informational engineering, National Taiwan University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Chenhui Hu",
+    "institution": "Institute of automation, Chinese academy of science, Chinese Academy of Sciences",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Chenxi Lin",
+    "institution": "Zhejiang University",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Chenxu Cui",
+    "institution": "Institute of Information Engineering, Chinese Academy of Sciences",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Chenyou Fan",
+    "institution": "South China Normal University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Cheonbok Park",
+    "institution": "Korea Advanced Institute of Science & Technology",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Chia-Yu Hung",
+    "institution": "Nanyang Technological University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Chihiro Taguchi",
+    "institution": "University of Notre Dame",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Ching-Yuen Huang",
+    "institution": "Rutgers University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Choongwon Kang",
+    "institution": "Sung Kyun Kwan University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Christabel Acquaye",
+    "institution": "University of Maryland, College Park",
+    "reviewed": "6",
+    "recognized": "1",
+    "percentage": "16"
+  },
+  {
+    "name": "Christopher Schr\u00f6der",
+    "institution": "Institute for Applied Informatics (InfAI)",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Chunkit Chan",
+    "institution": "The Hong Kong University of Science and Technology",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Chun Li",
+    "institution": "Shenzhen MSU\u2013BIT University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Chutong Meng",
+    "institution": "George Mason University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Claudia Borg",
+    "institution": "University of Malta",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Cong Wang",
+    "institution": "City University of Hong Kong",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Da Chang",
+    "institution": "University of the Chinese Academy of Sciences",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Da Sun Handason Tam",
+    "institution": "Fano Labs",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Daeyoung Kim",
+    "institution": "Korea Advanced Institute of Science and Technology",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Daeseon Choi",
+    "institution": "Soongsil University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Daifeng Li",
+    "institution": "SUN YAT-SEN UNIVERSITY",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Dailing Zhang",
+    "institution": "Institute of automation, Chinese academy of science, Chinese Academy of Sciences",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Dan Schumacher",
+    "institution": "University of Texas at San Antonio",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Dananjay Srinivas",
+    "institution": "University of Colorado at Boulder",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Daniela Teodorescu",
+    "institution": "University of Alberta",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Daniil Gurgurov",
+    "institution": "Universit\u00e4t des Saarlandes",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Danrui Li",
+    "institution": "Rutgers University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Daria Kotova",
+    "institution": "Applied AI Institute",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Dario Bertero",
+    "institution": "Legalicity ltd.",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Daryna Dementieva",
+    "institution": "Technische Universit\u00e4t M\u00fcnchen",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "David Dale",
+    "institution": "FAIR at Meta",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "David E. Losada",
+    "institution": "Universidad de Santiago de Compostela",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "David Vos",
+    "institution": "University of Amsterdam",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Davide Picca",
+    "institution": "Universit\u00e9 de Lausanne",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Dawei Xiang",
+    "institution": "University of Connecticut",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Dayeon Ki",
+    "institution": "University of Maryland, College Park",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Debaditya Roy",
+    "institution": "Indian Institute of Technology Kharagpur",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Debtanu Datta",
+    "institution": "Indian Institute of Technology Kharagpur",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Dehai Min",
+    "institution": "University of Illinois at Chicago",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Dehong Gao",
+    "institution": "Northwest Polytechnical University Xi'an",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Dennis Giovani Balreira",
+    "institution": "Universidade Federal do Rio Grande do Sul",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Desheng Wu",
+    "institution": "University of the Chinese Academy of Sciences",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Dhananjaya Gowda",
+    "institution": "Samsung",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Dinesh Khandelwal",
+    "institution": "International Business Machines",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Jingzhe Ding",
+    "institution": "ByteDance Inc.",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Dingyu Yang",
+    "institution": "Zhejiang University",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Diogo Tavares",
+    "institution": "Universidade NOVA de Lisboa",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Dong Wang",
+    "institution": "Tianjin University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Donghee Choi",
+    "institution": "Pusan National University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Dongjie Wang",
+    "institution": "Northeast Normal University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Dongjun Kim",
+    "institution": "Upstage",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Dongsheng Zhu",
+    "institution": "Renmin University of China",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Dongyu Liu",
+    "institution": "University of California, Davis",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Dora Zhao",
+    "institution": "Stanford University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Duc Anh Nguyen",
+    "institution": "Hanoi University of Science and Technology",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Dushyanta Dhyani",
+    "institution": "Amazon",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Dusit Niyato",
+    "institution": "Nanyang Technological University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Jia-Huei Ju",
+    "institution": "Johns Hopkins University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Edoardo Serra",
+    "institution": "Boise State University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Edward Curry",
+    "institution": "National University of Ireland, Galway",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Elena Tutubalina",
+    "institution": "Kazan Federal University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Elfia Bezou-Vrakatseli",
+    "institution": "INRIA",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Elisabeth Kirsten",
+    "institution": "Ruhr-Universit\u00e4t Bochum",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Emmanouil Zaranis",
+    "institution": "Instituto Superior T\u00e9cnico",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Emrul Hasan",
+    "institution": "University of British Columbia",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Enes Altinisik",
+    "institution": "Qatar Computing Research Institute",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Eojin Jeon",
+    "institution": "Korea University",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Erman Ayday",
+    "institution": "Case Western Reserve University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Ervine Zheng",
+    "institution": "Samsung",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Esteban Garces Arias",
+    "institution": "Ludwig-Maximilians-Universit\u00e4t M\u00fcnchen",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Yevgeniy Vorobeychik",
+    "institution": "Washington University, St. Louis",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Euiseong Seo",
+    "institution": "Sung Kyun Kwan University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Eunhwan Park",
+    "institution": "Korea University",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Faramarz Fekri",
+    "institution": "Georgia Institute of Technology",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Zhaoxin Feng",
+    "institution": "Hong Kong Polytechnic University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Fabrice Y Harel-Canada",
+    "institution": "LA General Hospital",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Faiz Ghifari Haznitrama",
+    "institution": "Korea Advanced Institute of Science & Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Faizad Ullah",
+    "institution": "Forman Christian College (A Chartered University)",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Fan Gao",
+    "institution": "The University of Tokyo,",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Fan Yang",
+    "institution": "Fujitsu",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Fangwei Zhu",
+    "institution": "Peking University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Fatemeh Shiri",
+    "institution": "Royal Melbourne Institute of Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Fattane Zarrinkalam",
+    "institution": "University of Guelph",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Fei Huang",
+    "institution": "LongShine",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Feng Zhou",
+    "institution": "Renmin University of China",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Fengxiao Tang",
+    "institution": "Central South University, China",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Florian Mai",
+    "institution": "Rheinische Friedrich-Wilhelms Universit\u00e4t Bonn",
+    "reviewed": "6",
+    "recognized": "1",
+    "percentage": "16"
+  },
+  {
+    "name": "Franziska Weeber",
+    "institution": "University of Stuttgart, Universit\u00e4t Stuttgart",
+    "reviewed": "6",
+    "recognized": "1",
+    "percentage": "16"
+  },
+  {
+    "name": "Frederic Kirstein",
+    "institution": "Georg-August Universit\u00e4t G\u00f6ttingen",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "F\u00e9lix Gaschi",
+    "institution": "Doctrine",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Xin GUO",
+    "institution": "Shanxi University ",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Gabriele Prato",
+    "institution": "Apple",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Gabriella Pasi",
+    "institution": "University of Milano-Bicocca",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Gaku Morio",
+    "institution": "Hitotsubashi University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Ge Lan",
+    "institution": "Nankai University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Geng Zhao",
+    "institution": "Medizinische Universit\u00e4t Innsbruck",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Georg Ahnert",
+    "institution": "Universit\u00e4t Mannheim",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "George Mikros",
+    "institution": "Hamad Bin Khalifa University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Gilad Gressel",
+    "institution": "Amrita Vishwa Vidyapeetham (Deemed University)",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Gongli Xi",
+    "institution": "Beijing University of Posts and Telecommunications",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Grace Kim",
+    "institution": "University of Pennsylvania",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Grace Li Zhang",
+    "institution": "Technische Universit\u00e4t Darmstadt",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Guangnan Ye",
+    "institution": "Fudan University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Guangyao Chen",
+    "institution": "Johns Hopkins University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Guanqin ZHANG",
+    "institution": "University of New South Wales",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Guanran Luo",
+    "institution": "Xiamen University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Guillermo Marco",
+    "institution": "Universidad Nacional de Educaci\u00f3n a Distancia",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Gulinigeer Abudouwaili",
+    "institution": "Xinjiang University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Gunjan Balde",
+    "institution": "Microsoft",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Guochao Jiang",
+    "institution": "Alibaba Group",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Guojun Yin",
+    "institution": "Meituan",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Gyu-Ho Shin",
+    "institution": "University of Illinois Chicago",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Hajime Hotta",
+    "institution": "UrAI",
+    "reviewed": "6",
+    "recognized": "1",
+    "percentage": "16"
+  },
+  {
+    "name": "Han-Cheol Cho",
+    "institution": "Upstage AI",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Hyuk-Yoon Kwon",
+    "institution": "Seoul National University of Science and Technology",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Haehyun Cho",
+    "institution": "Soongsil University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Haewoon Kwak",
+    "institution": "Indiana University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Haijun Zhang",
+    "institution": "University of Science and Technology Beijing",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Haim Dubossarsky",
+    "institution": "Queen Mary University of London",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Hamed Alhoori",
+    "institution": "Northern Illinois University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Hamed Damirchi",
+    "institution": "University of Adelaide",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Han-Chin Shing",
+    "institution": "Amazon",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Hangyeol Yoo",
+    "institution": "Korea Advanced Institute of Science & Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Han Wang",
+    "institution": "University of North Carolina at Chapel Hill",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Han Yuan",
+    "institution": "American Express",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Hang Chen",
+    "institution": "University of Science and Technology of China",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Hang Jiang",
+    "institution": "Northeastern University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Hani Alomari",
+    "institution": "Virginia Polytechnic Institute and State University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Hanjun Luo",
+    "institution": "New York University",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Hansi Hettiarachchi",
+    "institution": "Lancaster University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Hao Chen",
+    "institution": "The Chinese University of Hong Kong",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Hao Lang",
+    "institution": "Alibaba Group",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Hao Li",
+    "institution": "University of Arizona",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Hao Li",
+    "institution": "Washington University, Saint Louis",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Hao WU",
+    "institution": "The Hong Kong University of Science and Technology (GuangZhou)",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Hao Wang",
+    "institution": "Stevens Institute of Technology",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Hao Wu",
+    "institution": "Shanghai Jiaotong University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Hao Zhou",
+    "institution": "nanjing university",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Haofeng Zhang",
+    "institution": "Morgan Stanley",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Haolei Xu",
+    "institution": "Alibaba Group",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Haolin Jin",
+    "institution": "University of Sydney, University of Sydney",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Haomin Zhuang",
+    "institution": "University of Notre Dame",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Haoran Jin",
+    "institution": "University of Science and Technology of China",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Woody Haosheng Gan",
+    "institution": "Georgia Institute of Technology",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Haoyu Chen",
+    "institution": "University of Oulu",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Harper Hua",
+    "institution": "Amazon",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Hefei Ling",
+    "institution": "Huazhong University of Science and Technology",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Hengyang Zhou",
+    "institution": "nanjing university",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Hengxing Cai",
+    "institution": "SUN YAT-SEN UNIVERSITY",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Hengyu Luo",
+    "institution": "University of Helsinki",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Hiram Calvo",
+    "institution": "Instituto Polit\u00e9cnico Nacional",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Hiroaki Yamagiwa",
+    "institution": "SB Intuitions Corp.",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Hirohiko Suwa",
+    "institution": "Nara Institute of Science and Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Ho-Lam Chung",
+    "institution": "National Taiwan University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Hongseok Choi",
+    "institution": "Electronics and Telecommunications Research Institute",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Hongbang Yuan",
+    "institution": "Fudan University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Hongcheng Liu",
+    "institution": "Shanghai Jiaotong University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Hongjiao Guan",
+    "institution": "Qilu University of Technology (Shandong Academy of Sciences)",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Hongli Zhang",
+    "institution": "Harbin Institute of Technology",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Hongru Liang",
+    "institution": "Sichuan University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Hongyun Bao",
+    "institution": "Institute of automation, Chinese academy of science, Chinese Academy of Sciences",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "houcheng su",
+    "institution": "The Hong Kong University of Science and Technology",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Hour Kaing",
+    "institution": "National Institute of Information and Communications Technology (NICT), National Institute of Advanced Industrial Science and Technology",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Hoyun Song",
+    "institution": "Dankook University",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Hrishikesh Terdalkar",
+    "institution": "International Institute of Information Technology Hyderabad",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Hsin-Min Lu",
+    "institution": "National Taiwan University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Yiwen Hu",
+    "institution": "Renmin University of China",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Hu zhang",
+    "institution": "Shanxi University",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Huijia Wu",
+    "institution": "Beijing University of Posts and Telecommunications",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Huiqi Hu",
+    "institution": "East China Normal University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Huixin Zhan",
+    "institution": "New Mexico Institute of Mining & Technology",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Huiyin Xue",
+    "institution": "Mohamed bin Zayed University of Artificial Intelligence",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Hung-Shin Lee",
+    "institution": "National Taiwan Normal University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Huong Thanh Le",
+    "institution": "Hanoi University of Science and Technology",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Hwanjo Yu",
+    "institution": "Pohang University of Science and Technology",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Hyeongdon Moon",
+    "institution": "Carnegie Mellon University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Hyuk Lim",
+    "institution": "Korea Institute of Energy Technology (KENTECH)",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Hyun Kim",
+    "institution": "Seoul National University of Science & Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Hyunsouk Cho",
+    "institution": "Ajou University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Iacer Calixto",
+    "institution": "Amsterdam UMC, University of Amsterdam",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Ilker Kesen",
+    "institution": "Humboldt Universit\u00e4t zu Berlin",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Ishani Mondal",
+    "institution": "University of Maryland, College Park",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Ismail Rasim Ulgen",
+    "institution": "Johns Hopkins University",
+    "reviewed": "6",
+    "recognized": "1",
+    "percentage": "16"
+  },
+  {
+    "name": "Issa Sugiura",
+    "institution": "Institute of Science Tokyo",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Ivan Titov",
+    "institution": "University of Edinburgh",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Jaewon Chu",
+    "institution": "Korea University",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Jalal Mahmud",
+    "institution": "Megagon Labs",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "James Oldfield",
+    "institution": "University of Oxford",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Janek Bevendorff",
+    "institution": "Bauhaus Universit\u00e4t Weimar",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Jangho Lee",
+    "institution": "Incheon National University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Jannatun Noor",
+    "institution": "United International University",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Jason S Lucas",
+    "institution": "University of Colorado at Boulder",
+    "reviewed": "6",
+    "recognized": "1",
+    "percentage": "16"
+  },
+  {
+    "name": "Jewon Yeom",
+    "institution": "Seoul National University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Jeff M. Phillips",
+    "institution": "University of Utah",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Jeff Mitchell",
+    "institution": "University of Sussex",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Jenna Kanerva",
+    "institution": "University of Turku",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Jenny Kunz",
+    "institution": "Link\u00f6ping University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Jenny Liang",
+    "institution": "School of Computer Science, Carnegie Mellon University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Jeonghwan Lee",
+    "institution": "PricewaterhouseCoopers",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Jerry Huang",
+    "institution": "University of Illinois at Urbana-Champaign",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Jerry Kaplan",
+    "institution": "Stanford University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Jia Li",
+    "institution": "Ant Group",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Jia Zhu",
+    "institution": "Zhejiang Normal University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Jiahao Chen",
+    "institution": "Zhejiang University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Jiajun Liu",
+    "institution": "Southeast University",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Jialu Li",
+    "institution": "University of Arizona",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Jialu Wang",
+    "institution": "AWS",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Jian Chang",
+    "institution": "Bournemouth University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Jian Lang",
+    "institution": "University of Electronic Science and Technology of China",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Jiang Zhong",
+    "institution": "Chongqing University",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Jiangbo Yu",
+    "institution": "McGill University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Jiangchao Yao",
+    "institution": "Shanghai Jiaotong University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Jianjian Liu",
+    "institution": "Southeast University",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Jianshu Zhang",
+    "institution": "Northwestern University",
+    "reviewed": "6",
+    "recognized": "1",
+    "percentage": "16"
+  },
+  {
+    "name": "Jianxin Yin",
+    "institution": "Renmin University of China",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Jianyu Zheng",
+    "institution": "University of Electronic Science and Technology of China",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Jiaqi Xue",
+    "institution": "University of Central Florida",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Jiarun Fu",
+    "institution": "Beijing Institute of Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Jiatong Ma",
+    "institution": "Institute of automation, Chinese academy of science, Chinese Academy of Sciences",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Jiaxiang Chen",
+    "institution": "Fudan University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Jiaxiang Ren",
+    "institution": "Aicadium",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Jiaxin Luo",
+    "institution": "South China University of Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Jiaxin Ye",
+    "institution": "Fudan University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Jiayan Guo",
+    "institution": "Tencent",
+    "reviewed": "6",
+    "recognized": "1",
+    "percentage": "16"
+  },
+  {
+    "name": "Jiayang Chen",
+    "institution": "The Chinese University of Hong Kong",
+    "reviewed": "11",
+    "recognized": "1",
+    "percentage": "9"
+  },
+  {
+    "name": "Jiayi Li",
+    "institution": "ModelBest",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Jiayi Zhang",
+    "institution": "University of Chicago",
+    "reviewed": "6",
+    "recognized": "1",
+    "percentage": "16"
+  },
+  {
+    "name": "Jiayu Lin",
+    "institution": "Shanghai Innovation Institute",
+    "reviewed": "6",
+    "recognized": "1",
+    "percentage": "16"
+  },
+  {
+    "name": "Jibin Wu",
+    "institution": "Hong Kong Polytechnic University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Jie Liu",
+    "institution": "University of Michigan - Ann Arbor",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Jie Shi",
+    "institution": "Fudan University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Jielong Tang",
+    "institution": "SUN YAT-SEN UNIVERSITY",
+    "reviewed": "6",
+    "recognized": "1",
+    "percentage": "16"
+  },
+  {
+    "name": "Jierun Chen",
+    "institution": "Huawei Technologies Ltd.",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Jieui Kang",
+    "institution": "Pohang University of Science and Technology",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Jincenzi Wu",
+    "institution": "The Chinese University of Hong Kong",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Jinchang Hou",
+    "institution": "Baidu",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Jingxuan Li",
+    "institution": "China Telecom",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Jinkun Chen",
+    "institution": "Dalhousie University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Jinsung Kim",
+    "institution": "Korea University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Jintao Huang",
+    "institution": "Ohio State University, Columbus",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Jinwei Hu",
+    "institution": "University of Liverpool",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Jinwoo Jang",
+    "institution": "Sung Kyun Kwan University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Jinyoung Park",
+    "institution": "Korea Advanced Institute of Science & Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Jinzhe Li",
+    "institution": "Jilin University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Jiqun Liu",
+    "institution": "University of Wisconsin - Milwaukee",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Jiuan Zhou",
+    "institution": "Shanghai Innovation Institute",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Jiuheng Lin",
+    "institution": "Peking University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Johann-Mattis List",
+    "institution": "Universit\u00e4t Passau",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "John Torous",
+    "institution": "Harvard University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Jonathan Frankle",
+    "institution": "Databricks",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Jongho Kim",
+    "institution": "Seoul National University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Joonyong Park",
+    "institution": "The University of Tokyo",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Joseph Paul Cohen",
+    "institution": "Amazon",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Joshua Ong Jun Leang",
+    "institution": "Mohamed bin Zayed University of Artificial Intelligence",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Jos\u00e9 Javier Saiz",
+    "institution": "Barcelona Supercomputing Center",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Joyanta Jyoti Mondal",
+    "institution": "Independent",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Julie Weeds",
+    "institution": "University of Sussex",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Julien Yu",
+    "institution": "Oracle",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Junhoo Lee",
+    "institution": "Korea Advanced Institute of Science & Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Jun Bai",
+    "institution": "Adelaide University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Jun Li",
+    "institution": "City University of New York",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Jun Yang",
+    "institution": "Beijing Institute of Technology",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Juncheng Dong",
+    "institution": "Duke University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Lee Jung-Mok",
+    "institution": "Korea Advanced Institute of Science & Technology",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Jungwoo Park",
+    "institution": "Korea University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Junil Won",
+    "institution": "Korea Advanced Institute of Science & Technology",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Junmo Kim",
+    "institution": "Korea Advanced Institute of Science and Technology",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Junsol Kim",
+    "institution": "University of Chicago",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Junxiao Shen",
+    "institution": "Memories.ai",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Jyotika Singh",
+    "institution": "Oracle",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Ke Xu",
+    "institution": "Shanghai Jiaotong University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Kai Tian",
+    "institution": "Tsinghua University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Kailin Jiang",
+    "institution": "Tencent Project UP ",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Kailong Wang",
+    "institution": "National University of Singapore",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Kaiwen Wei",
+    "institution": "Chongqing University",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Kaiwen Xue",
+    "institution": "Beijing University of Posts and Telecommunications",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Kaiyan Zhao",
+    "institution": "The University of Tokyo",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "kaiyuan liu",
+    "institution": "Zhejiang University",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Kangning Shen",
+    "institution": "Peking University",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Kate Knill",
+    "institution": "University of Cambridge",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Kaveh Eskandari Miandoab",
+    "institution": "Tufts University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Kazuo Hara",
+    "institution": "Yamagata University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Ke-Wei Huang",
+    "institution": "National University of Singapore",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Kejing Xia",
+    "institution": "Georgia Institute of Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Keman Huang",
+    "institution": "Renmin University of China",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Kenneth Joseph",
+    "institution": "State University of New York at Buffalo",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Keuntae Kim",
+    "institution": "Hanyang University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Khaoula Chehbouni",
+    "institution": "McGill University, McGill University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Khyati Mahajan",
+    "institution": "ServiceNow Inc",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Kien Do",
+    "institution": "VinSmart Future",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Kiet Van Nguyen",
+    "institution": "University of Information Technology, VNU-HCM",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Koichi Onoue",
+    "institution": "Fujitsu Research of America",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Kordula De Kuthy",
+    "institution": "University of Tuebingen",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Kosuke Doi",
+    "institution": "Seikei University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Koustav Rudra",
+    "institution": "Indian Institute of Technology Kharagpur ",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Krinos Li",
+    "institution": "Imperial College London",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Krishnashree Achuthan",
+    "institution": "Amrita Vishwa Vidyapeetham (Deemed University)",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Krisztian Balog",
+    "institution": "Google",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Kumail Alhamoud",
+    "institution": "Massachusetts Institute of Technology",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Kunhui Lee",
+    "institution": "Ulsan National Institute of Science and Technology",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Kun-Ta Chuang",
+    "institution": "National Cheng Kung University",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Kuo Yang",
+    "institution": "Northeastern University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Kushal Raj Bhandari",
+    "institution": "Rensselaer Polytechnic Institute",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Kutluhan Erol",
+    "institution": "Izmir University of Economics",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Kwesi Adu Cobbina",
+    "institution": "University of Maryland, College Park",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Kyeongmin Rim",
+    "institution": "Brandeis University",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Kyubyung Chae",
+    "institution": "Qualcomm Inc, QualComm",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "KyungJoong Kim",
+    "institution": "Gwangju Institute of Science and Technology",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Lance Calvin Lim Gamboa",
+    "institution": "University of Birmingham",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Lanmiao Liu",
+    "institution": "Utrecht University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Le An Ha",
+    "institution": "Ho Chi Minh City University of Foreign Languages and Information Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Lee Kezar",
+    "institution": "Johns Hopkins University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Lei Xu",
+    "institution": "EPFL - EPF Lausanne",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Zhixiang Lu",
+    "institution": "Tencent",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Li Li",
+    "institution": "Southwest University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Siyan Li",
+    "institution": "Columbia University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Li Sun",
+    "institution": "Amazon",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Li Yang",
+    "institution": "University of North Carolina at Charlotte",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Lihuo He",
+    "institution": "Xidian University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Lijing Wang",
+    "institution": "New Jersey Institute of Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Lili Pan",
+    "institution": "University of Electronic Science and Technology of China",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Liming Fang",
+    "institution": "Nanjing University of Aeronautics and Astronautics",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Lin Liu",
+    "institution": "National University of Defense Technology",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Linjuan Wu",
+    "institution": "Xiaohongshu",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Linjun Li",
+    "institution": "Meituan",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Runxuan Liu",
+    "institution": "Harbin Institute of Technology",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Loic De Langhe",
+    "institution": "Universiteit Gent",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Longin Jan Latecki",
+    "institution": "Temple University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Longze Chen",
+    "institution": "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Chinese Academy of Sciences",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Lorena Calvo-Bartolom\u00e9",
+    "institution": "Bocconi University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Luca Luceri",
+    "institution": "University of Southern California",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Lucas Georges Gabriel Charpentier",
+    "institution": "National Library of Norway",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Luciano Del Corro",
+    "institution": "Universidad de San Andres",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Lucien Carroll",
+    "institution": "Independent",
+    "reviewed": "6",
+    "recognized": "1",
+    "percentage": "16"
+  },
+  {
+    "name": "MD AZAM HOSSAIN",
+    "institution": "Islamic University of Technology",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Maharaj Brahma",
+    "institution": "Indian Institute of Technology Hyderabad",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Maja Mataric",
+    "institution": "University of Southern California",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Maksim Kuznetsov",
+    "institution": "Insilico Medicine",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Manos Papagelis",
+    "institution": "York University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Maomi Ueno",
+    "institution": "University of Electro-Communications, Tokyo Institute of Technology",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Marco Braga",
+    "institution": "University of Milan - Bicocca",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Marco Naguib",
+    "institution": "Assistance Publique \u2013 H\u00f4pitaux de Paris",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Marco Zanella",
+    "institution": "University of Padua",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Marcos M. Raimundo",
+    "institution": "Universidade Estadual de Campinas",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Margaret M. Fleck",
+    "institution": "University of Illinois at Urbana-Champaign",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Maribel Acosta",
+    "institution": "Technische Universit\u00e4t M\u00fcnchen",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Marie Mikulov\u00e1",
+    "institution": "Charles University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Mark-Jan Nederhof",
+    "institution": "University of St Andrews",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Marlene Lutz",
+    "institution": "Universit\u00e4t Mannheim",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Marta Marchiori Manerba",
+    "institution": "University of Turin",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Martha Palmer",
+    "institution": "University of Colorado at Boulder",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Martin Gerlach",
+    "institution": "Wikimedia Foundation",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Martin Spindler",
+    "institution": "Universit\u00e4t Hamburg",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Martin Steinebach",
+    "institution": "Fraunhofer SIT",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Masahiro Suzuki",
+    "institution": "Amova Asset Management Co., Ltd.",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Matteo Migliarini",
+    "institution": "University of Roma \"La Sapienza\"",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Matthew Purver",
+    "institution": "Queen Mary University of London",
+    "reviewed": "6",
+    "recognized": "1",
+    "percentage": "16"
+  },
+  {
+    "name": "Max Glockner",
+    "institution": "Amazon",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Maximilian Splieth\u00f6ver",
+    "institution": "Leibniz University Hannover",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Mayank Anand",
+    "institution": "Indian Institute of Information Technology Allahabad",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Mayumi Ohta",
+    "institution": "Heidelberg University",
+    "reviewed": "6",
+    "recognized": "1",
+    "percentage": "16"
+  },
+  {
+    "name": "Md. Atabuzzaman",
+    "institution": "Virginia Polytechnic Institute and State University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Md Mahadi Hasan Nahid",
+    "institution": "University of Alberta",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Md Mezbaur Rahman",
+    "institution": "University of Illinois at Chicago",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Meghavarshini Krishnaswamy",
+    "institution": "University of Maryland, College Park",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Melanie Subbiah",
+    "institution": "Brown University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Mengna Zhu",
+    "institution": "National University of Defense Technology",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Mengyang Qiu",
+    "institution": "Saint Elizabeth University",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Miaobo Hu",
+    "institution": "University of the Chinese Academy of Sciences",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Yang Liu",
+    "institution": "Beijing Institute for General Artificial Intelligence",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Michael Wiegand",
+    "institution": "Universit\u00e4t Vienna",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Milad Alshomary",
+    "institution": "McMaster University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Milena Gazdieva",
+    "institution": "Applied AI Institute ",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Min Chen",
+    "institution": "Vrije Universiteit Amsterdam",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Minjae Lee",
+    "institution": "FuriosaAI",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Min Peng",
+    "institution": "Wuhan University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Ming Li",
+    "institution": "The Chinese University of Hong Kong (Shenzhen)",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Ming Yin",
+    "institution": "Duke University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Minghao Guo",
+    "institution": ", Rutgers University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Mingyue Huo",
+    "institution": "University of Illinois at Urbana-Champaign",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Minh Ngoc Ta",
+    "institution": "Mohamed bin Zayed University of Artificial Intelligence",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Minyu Chen",
+    "institution": "Shenzhen Technology University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Minzheng Wang",
+    "institution": "Institute of automation, Chinese academy of science, Chinese Academy of Sciences",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Miriam Wanner",
+    "institution": "Johns Hopkins University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Yihao Hu",
+    "institution": "Westlake University",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Mohit Chandra",
+    "institution": "Georgia Institute of Technology",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Mohsen Fayyaz",
+    "institution": "University of California, Los Angeles",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Momose Oyama",
+    "institution": "Kyoto University, Kyoto University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Mononito Goswami",
+    "institution": "Amazon",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Morteza Rezanejad",
+    "institution": "Concordia University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Muhammad Huzaifah",
+    "institution": "Recho AI",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Mun Yong Yi",
+    "institution": "Korea Advanced Institute of Science & Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Na Min An",
+    "institution": "Sony",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Naibin Gu",
+    "institution": "Institute of Information Engineering, Chinese Academy of Sciences",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Naibo Wang",
+    "institution": "Zhejiang University",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Najim Dehak",
+    "institution": "Johns Hopkins University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Nathan Ong",
+    "institution": "Duquesne University",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Neda Jamshidi",
+    "institution": "University of Siena",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Nemika Tyagi",
+    "institution": "Arizona State University",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Nguyen-Khang Le",
+    "institution": "Japan Advanced Institute of Science and Technology",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Nicolas CHESNEAU",
+    "institution": "Ekimetrics SAS",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Nishant Kambhatla",
+    "institution": "Emtelligent",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Nuo Qun",
+    "institution": "Xizang University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Nura Aljaafari",
+    "institution": "University of Manchester",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Oleg Kachan",
+    "institution": "HSE University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "\u00d6zge Alacam",
+    "institution": "Ludwig-Maximilians-Universit\u00e4t M\u00fcnchen",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "P. Reddy",
+    "institution": "International Institute of Information Technology Hyderabad, Dhirubhai Ambani Institute Of Information and Communication Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Pengfei Wei",
+    "institution": "MTRI Tokyo Technology Research Institute",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Pablo Loyola",
+    "institution": "Rakuten Group",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Pannaga Shivaswamy",
+    "institution": "Adobe Systems",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Partha Basuchowdhuri",
+    "institution": "Indian Association for the Cultivation of Science",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Patomporn Payoungkhamdee",
+    "institution": "Vidyasirimedhi Institute of Science and Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Patrick Y. Wu",
+    "institution": "American University",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Paul Caillon",
+    "institution": "Universit\u00e9 Paris Dauphine - PSL",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Paul He",
+    "institution": "Nanyang Technological University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Pei Xu",
+    "institution": "Institute of automation, Chinese academy of science, Chinese Academy of Sciences",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Peijia Qin",
+    "institution": "University of California, San Diego",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Peilin CHEN",
+    "institution": "City University of Hong Kong",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Peilin Feng",
+    "institution": "Nanyang Technological University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Peilin Jiang",
+    "institution": "Xi'an Jiaotong University",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Peiran Wang",
+    "institution": "University of California, Los Angeles",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Peiwen Li",
+    "institution": "Yale University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Peixuan Zhang",
+    "institution": "Beijing University of Posts and Telecommunications",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Peiyang Liu",
+    "institution": "Peking University",
+    "reviewed": "6",
+    "recognized": "1",
+    "percentage": "16"
+  },
+  {
+    "name": "Pengcheng Xu",
+    "institution": "University of California, Irvine",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Pier Felice Balestrucci",
+    "institution": "University of Turin",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Pingjun Hong",
+    "institution": "Universit\u00e4t Vienna",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Pittawat Taveekitworachai",
+    "institution": "Nanyang Technological University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Po-Chun Chen",
+    "institution": "National Taiwan University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Polydoros Giannouris",
+    "institution": "University of Manchester",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Ponhvoan Srey",
+    "institution": "Nanyang Technological University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Prakhar Gupta",
+    "institution": "Department of Computer Science, University of Toronto",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Pranab Sahoo",
+    "institution": "Walmart",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Pride Kavumba",
+    "institution": "SB Intuitions",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Pritom Saha Akash",
+    "institution": "Amazon",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Priyanshu Karmakar",
+    "institution": "IIT Bhubaneswar",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Purva Chiniya",
+    "institution": "Amazon",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Qi Wei",
+    "institution": "Nanyang Technological University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Qi Zhang",
+    "institution": "Zhejiang University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Qian Wan",
+    "institution": "Central China Normal University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Qian Yin",
+    "institution": "Beijing Normal University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Qiang Yin",
+    "institution": "Shanghai Jiaotong University",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Qimai Li",
+    "institution": "Jiwei Fund",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Qiming Zhu",
+    "institution": "The Chinese University of Hong Kong Shenzhen",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Qing Zong",
+    "institution": "Hong Kong University of Science and Technology",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Qingcan Kang",
+    "institution": "Huawei Technologies Ltd.",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Qingcheng Zeng",
+    "institution": "Northwestern University, Northwestern University",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Qingguo Hu",
+    "institution": "Xiamen University",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Qingyu Yin",
+    "institution": "national university of singaore, National University of Singapore",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Qiwei Peng",
+    "institution": "University of Copenhagen",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Qiyao Wang",
+    "institution": "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Qiyuan Tian",
+    "institution": "Tsinghua University",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Rabab Abdelfattah",
+    "institution": "University of Southern Mississippi",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Rachel Bawden",
+    "institution": "Inria",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Rachel Wicks",
+    "institution": "Bloomberg",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Rafael Valencia-Garc\u00eda",
+    "institution": "Universidad de Murcia",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Rahul Mishra",
+    "institution": "Fujitsu Research and Development Center Co. Ltm.",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Rajatsubhra Chakraborty",
+    "institution": "University of North Carolina at Charlotte",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Rajiv Ratn Shah",
+    "institution": "Indian Institute of Technology, Kanpur",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Rajkumar Pujari",
+    "institution": "Amazon",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Rami Puzis",
+    "institution": "Ben Gurion University of the Negev",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Raz Lapid",
+    "institution": "Intuit",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Renkai Ma",
+    "institution": "University of Cincinnati",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Renxi Wang",
+    "institution": "Mohamed bin Zayed University of Artificial Intelligence",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Renyi Qu",
+    "institution": "Microsoft",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Reto Gubelmann",
+    "institution": "University of Zurich",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Richard Bowden",
+    "institution": "University of Surrey",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Roland Aydin",
+    "institution": "Universit\u00e4t des Saarlandes",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Rong Shan",
+    "institution": "Shanghai Jiaotong University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Rongxin Zhu",
+    "institution": "Oracle",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Ruchira Dhar",
+    "institution": "University of Copenhagen",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Ruiqiang Guo",
+    "institution": "Hebei Normal University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Rui Lv",
+    "institution": "University of Science and Technology of China",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Rui Sun",
+    "institution": "Tsinghua University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Ruirui Chen",
+    "institution": "A*STAR",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Ruiyang Huang",
+    "institution": "Peking University",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Rushil Thareja",
+    "institution": "Mohamed bin Zayed University of Artificial Intelligence",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Ruyuan Wan",
+    "institution": "Pennsylvania State University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Saejin Kim",
+    "institution": "Seoul National University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "SHAHID SHAFI DAR",
+    "institution": "Indian Institute of Technology, Indore",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Sekh Mainul Islam",
+    "institution": "Copenhagen University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Sabbir Ahmed",
+    "institution": "Queen's University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Sabine Weber",
+    "institution": "Otto-Friedrich Universit\u00e4t Bamberg",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Sachin Kumar",
+    "institution": "LexisNexis",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Sahan Bulathwela",
+    "institution": "University College London, University of London",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Saiyue Lyu",
+    "institution": "University of British Columbia",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Sangdo Han",
+    "institution": "CEO Biz School",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "sangmin kim",
+    "institution": "Hanhwa Group",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Sangwhan Moon",
+    "institution": "Google",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Sangwon Yu",
+    "institution": "Upstage AI",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Sangwoo Kang",
+    "institution": "Gachon University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Sanjay Das",
+    "institution": "Oak Ridge National Laboratory",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Sashank Varma",
+    "institution": "Georgia Institute of Technology",
+    "reviewed": "6",
+    "recognized": "1",
+    "percentage": "16"
+  },
+  {
+    "name": "Sauleh Eetemadi",
+    "institution": "University of Birmingham",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Senjie Jin",
+    "institution": "Fudan University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Seongtae Hong",
+    "institution": "Korea University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Sergio Burdisso",
+    "institution": "Idiap Research Institute",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Sergiu Nisioi",
+    "institution": "University of Bucharest",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Seunghan Lee",
+    "institution": "Data Intelligence Lab, LG AI Research",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Seyedarmin Azizi",
+    "institution": "University of Southern California",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Shahar Katz",
+    "institution": "Tel Aviv University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Shai Fine",
+    "institution": "Reichman University",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Shan Yu",
+    "institution": "Institute of automation, Chinese academy of science, Chinese Academy of Sciences",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Shanshan Wang",
+    "institution": "University of Macau",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Shanu Kumar",
+    "institution": "Mohamed bin Zayed University of Artificial Intelligence",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Shaomu Tan",
+    "institution": "SB Intuitions Corp.",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Shaorong Xie",
+    "institution": "Shanghai University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Shayan Bali",
+    "institution": "Thomson Reuters",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Sheetal Kalyani",
+    "institution": "Indian Institute of Technology, Madras",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Shelly Vishwakarma",
+    "institution": "University of Southampton",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Shenbin Qian",
+    "institution": "University of Oslo",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Shengling Wang",
+    "institution": "Beijing Normal University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Shengqian Qin",
+    "institution": "Shanghai Jiaotong University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Shijia Zhou",
+    "institution": "Ludwig-Maximilians-Universit\u00e4t M\u00fcnchen",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Shijian Deng",
+    "institution": "The University of Texas at Dallas",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Shijun Li",
+    "institution": "University of Texas at Austin",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Shiqian Zhao",
+    "institution": "Nanyang Technological University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Shirin Seyedsalehi",
+    "institution": "Toronto Metropolitan University",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Shivam Chauhan",
+    "institution": "Mohamed bin Zayed University of Artificial Intelligence",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Shiyu Ji",
+    "institution": "Harbin Institute of Technology",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Shizheng Hou",
+    "institution": "national university of singaore, National University of Singapore",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Shouren Wang",
+    "institution": "Case Western Reserve University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Shuai Liu",
+    "institution": "University of Southern California, Information Sciences Institute",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Shuaijie She",
+    "institution": "nanjing university",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Shuangwu chen",
+    "institution": "University of Science and Technology of China",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Shubo Zhang",
+    "institution": "The Chinese University of Hong Kong",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Shuicheng YAN",
+    "institution": "National University of Singapore",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Shunkai Zhang",
+    "institution": "Peking University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Shuohuan Wang",
+    "institution": "Baidu",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Shuyue Hu",
+    "institution": "Shanghai Artificial Intelligence Laboratory",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Shuzheng Si",
+    "institution": "Tsinghua University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Sidharth Ranjan",
+    "institution": "Indian Institute of Technology, Jodhpur",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Sihang Jiang",
+    "institution": "Fudan University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Sihong Wu",
+    "institution": "University of Maryland, College Park",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Sijie Wu",
+    "institution": "Huawei Technologies Ltd.",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Simon M\u00fcnker",
+    "institution": "Universit\u00e4t Trier",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Simon Razniewski",
+    "institution": "Technische Universit\u00e4t Dresden",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Sinh Vu Trong",
+    "institution": "Banking Academy of Vietnam",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Siyang Liu",
+    "institution": "University of Michigan - Ann Arbor",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Siyuan Liang",
+    "institution": "Nanyang Technological University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "So Kuroki",
+    "institution": "Sakana AI",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Somin Wadhwa",
+    "institution": "Qualtrics",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Son Ha Xuan",
+    "institution": "RMIT International University Vietnam",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Son N. Tran",
+    "institution": "Deakin University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Songhao Wu",
+    "institution": "Renmin University of China",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Sophie Rosset",
+    "institution": "LISN, CNRS, Universit\u00e9 Paris-Saclay",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Srija Anand",
+    "institution": "University of Maryland, College Park",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Srija Mukhopadhyay",
+    "institution": "International Institute of Information Technology Hyderabad",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Stefan L. Frank",
+    "institution": "Radboud University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Stefano Menini",
+    "institution": "Fondazione Bruno Kessler",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Stephanie Fong",
+    "institution": "Monash University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Stephen D. Richardson",
+    "institution": "Brigham Young University",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Steven Y. Feng",
+    "institution": "Stanford University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Suchendra M. Bhandarkar",
+    "institution": "University of Georgia",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Sudhir Yarram",
+    "institution": "Adobe Systems",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Suha Kwak",
+    "institution": "POSTECH",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Suhyun Kim",
+    "institution": "Kyung Hee University",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Sulaiman Vesal",
+    "institution": "Microsoft",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Sultan Alrowili",
+    "institution": "IBM Research",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Suman Adhya",
+    "institution": "Technische Universit\u00e4t Darmstadt",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Sundong Kim",
+    "institution": "Gwangju Institute of Science and Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Sungchul Choi",
+    "institution": "Pukyong National University",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Suryabhan Singh Hada",
+    "institution": "PayPal Inc.",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Susanna R\u00fccker",
+    "institution": "Humboldt-Universit\u00e4t zu Berlin",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Syeda Jannatus Saba",
+    "institution": "State University of New York at Stony Brook",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Takumi Goto",
+    "institution": "Hitachi, Ltd.",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Tanir \u00d6z\u00e7elebi",
+    "institution": "Eindhoven University of Technology",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Tengfei Tu",
+    "institution": "Beijing University of Posts and Telecommunications",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Teresa Lynn",
+    "institution": "Mohamed bin Zayed University of Artificial Intelligence",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Tetsuro Morimura",
+    "institution": "CyberAgent, Inc.",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Thao Minh Le",
+    "institution": "Pennsylvania State University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Thomas Fran\u00e7ois",
+    "institution": "UCL",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Thomas Hikaru Clark",
+    "institution": "New York University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Tian Gao",
+    "institution": "Anhui Laboratory for Safe Artificial Intelligence in the Yangtze River Delta",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Tiancheng Xing",
+    "institution": "Institute of Science Tokyo",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Tianwei Zhang",
+    "institution": "Nanyang Technological University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Tianyu Chen",
+    "institution": "University of Texas at Austin",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Tina B\u00f6gel",
+    "institution": "Universit\u00e4t Konstanz",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Tingting Zhu",
+    "institution": "University of Oxford",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Tobias Schreieder",
+    "institution": "Technische Universit\u00e4t Dresden",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Tong Li",
+    "institution": "Beijing University of Technology",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Tong Yang",
+    "institution": "Peking University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Tung Le",
+    "institution": "Ho Chi Minh city University of Science, Vietnam National University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Tuomas Oikarinen",
+    "institution": "FAR.AI",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Unggi Lee",
+    "institution": "Korea University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Unsang Park",
+    "institution": "Sogang University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Utsav Maskey",
+    "institution": "Macquarie University",
+    "reviewed": "11",
+    "recognized": "1",
+    "percentage": "9"
+  },
+  {
+    "name": "Vaidehi Patil",
+    "institution": "Department of Computer Science, University of North Carolina at Chapel Hill",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Valeria Fionda",
+    "institution": "University of Calabria",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Van-Hien Tran",
+    "institution": "National Institute of Information and Communications Technology (NICT), National Institute of Advanced Industrial Science and Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Vedant Khandelwal",
+    "institution": "IBM, International Business Machines",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Vedant Palit",
+    "institution": "Max Planck Institute for Intelligent Systems, Max-Planck Institute",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Wai Kin Victor Chan",
+    "institution": "Shenzhen International Graduate School, Tsinghua University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Vinayak Abrol",
+    "institution": "Indraprastha Institute of Information Technology, Delhi",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Vincent Barreaud",
+    "institution": "IRISA, Universit\u00e9 Rennes",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Vinh Van Nguyen",
+    "institution": "Vietnam National University Hanoi",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Vivek Narayanaswamy",
+    "institution": "Lawrence Livermore National Labs",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Yun-Nung Chen",
+    "institution": "National Taiwan University",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Wanhao Liu",
+    "institution": "Tencent",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Wanjing Anya Ma",
+    "institution": "Stanford University",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Wanyuan Wang",
+    "institution": "Southeast University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Wataru Hashimoto",
+    "institution": "Nara Institute of Science and Technology",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Wei Wang",
+    "institution": "Alibaba Group",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Wei Wu",
+    "institution": "Inner Mongolia University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Wei Xie",
+    "institution": "National University of Defense Technology",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Weikang Zhou",
+    "institution": "Alibaba Group",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Weiqing Luo",
+    "institution": "Arizona State University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Weiyu Zhang",
+    "institution": "Qilu University of Technology",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Wen Shen",
+    "institution": "Tongji University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Wenbin Hu",
+    "institution": "Hong Kong University of Science and Technology",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Wenbin Ouyang",
+    "institution": "Amazon",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Wentao Bao",
+    "institution": "Meta",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Wenxin Hu",
+    "institution": "East China Normal University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Wenxuan Zhu",
+    "institution": "King Abdullah University of Science and Technology",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Will LeVine",
+    "institution": "Anduril Industries",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "William Hogan",
+    "institution": "Facebook",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "William Timkey",
+    "institution": "New York University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Wooyoung Go",
+    "institution": "ETRI",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Woojin Lee",
+    "institution": "Dongguk University-Seoul",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Wooju Kim",
+    "institution": "Yonsei University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Woomin Song",
+    "institution": "KAIST",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Wujiang Xu",
+    "institution": "Rutgers University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Xinjie Chen",
+    "institution": "Zhejiang University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Xi Chen",
+    "institution": "Nanyang Technological University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Xiabing Zhou",
+    "institution": "Capital Normal University",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Xiang Li",
+    "institution": "Nankai University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Xiangmo Zhao",
+    "institution": "Chang'an University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Xiangping Chen",
+    "institution": "SUN YAT-SEN UNIVERSITY",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Xiangqi Jin",
+    "institution": "The Hong Kong University of Science and Technology (Guangzhou)",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Xiangyu Zhao",
+    "institution": "Hong Kong Polytechnic University",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Xiangzhong Luo",
+    "institution": "Southeast University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Xianjie Wu",
+    "institution": "Beijing Information Science & Technology University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Xiaobo Guo",
+    "institution": "Institute of Information Engineering, Chinese Academy of Sciences",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Xiaobo Wang",
+    "institution": "Beijing Institute for General Artificial Intelligence",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Xiaofen Xing",
+    "institution": "South China University of Technology",
+    "reviewed": "6",
+    "recognized": "1",
+    "percentage": "16"
+  },
+  {
+    "name": "Xiaofeng Shi",
+    "institution": "BAAI",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Xiaohang Xu",
+    "institution": "The University of Tokyo",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Xiaojuan Tan",
+    "institution": "University of Lille",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Xiaolin Qin",
+    "institution": "University of the Chinese Academy of Sciences",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Xiaoman Wang",
+    "institution": "East China Normal University",
+    "reviewed": "6",
+    "recognized": "1",
+    "percentage": "16"
+  },
+  {
+    "name": "Xiaoping Zhou",
+    "institution": "Beijing University of Civil Engineering and Architecture",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Xiaosong Yang",
+    "institution": "Bournemouth University",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Xiaotian Wang",
+    "institution": "The University of Tokyo",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Xiaowei Jia",
+    "institution": "Rutgers University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Xiaoxiao Miao",
+    "institution": "Duke Kunshan University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Xiaoxue Han",
+    "institution": "Amazon Web Services",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Xiaoyang Hao",
+    "institution": "Northeastern University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Xin Liu",
+    "institution": "University of Michigan - Ann Arbor",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Xin Lu",
+    "institution": "Harbin Institute of Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Xin Wang",
+    "institution": "The Hong Kong University of Science and Technology",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Xin Shen",
+    "institution": "Adelaide University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Xin Sun",
+    "institution": "Beijing Institute of Technology",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Xinhui Tu",
+    "institution": "Central China Normal University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Xinping Zhao",
+    "institution": "Shenzhen Loop Area Institute",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Xintong Song",
+    "institution": "Harbin Institute of Technology",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Xinyi Chen",
+    "institution": "University of Amsterdam",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Xinyi Liu",
+    "institution": "University of Illinois at Urbana-Champaign",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Xinyu Zhao",
+    "institution": "University of North Carolina at Chapel Hill",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Xinyue Liu",
+    "institution": "Dalian University of Technology",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Xinyue Xu",
+    "institution": "Pivotal Research Ltd.",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Xiuquan Hou",
+    "institution": "Xi'an Jiaotong University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Xu Zheng",
+    "institution": "Florida International University",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Xuan-Bach Le",
+    "institution": "Ho Chi Minh City University of Technology",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Xuan Liu",
+    "institution": "University of California, San Diego",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Xuejun Yu",
+    "institution": "Ant International",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Xusen Cheng",
+    "institution": "Renmin University of China",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Xuwei Tan",
+    "institution": "Ohio State University, Columbus",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Xuyan Ye",
+    "institution": "Renmin University of China",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Xuyang Wu",
+    "institution": "ByteDance Inc.",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "YONGJIAN CHEN",
+    "institution": "MTRI Tokyo Technology Research Institute",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Yuyang Dai",
+    "institution": "Florida State University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Yahui Fu",
+    "institution": "Nagoya University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Yanbei Jiang",
+    "institution": "University of Melbourne",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Yanchen Deng",
+    "institution": "Nanyang Technological University",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Yang Ouyang",
+    "institution": "North Carolina State University",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Yang Zhang",
+    "institution": "University of North Texas",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Yanghao Zhou",
+    "institution": "Canva Research",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Yanghui Rao",
+    "institution": "SUN YAT-SEN UNIVERSITY",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Yangmin Huang",
+    "institution": "University of Science and Technology of China",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Yanhao Jia",
+    "institution": "Token Foundry",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Yanru Xiao",
+    "institution": "Amazon",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Yantuan Xian",
+    "institution": "Yunnan Key Laboratory of Artificial Intelligence",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Yao Dong",
+    "institution": "Beijing Zhongke ScienceOne Technology Co., Ltd.",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Yao Lu",
+    "institution": "University College London",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Yasheng SUN",
+    "institution": "King Abdullah University of Science and Technology",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Yatian Shen",
+    "institution": "Henan Univeristy",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Ye Yuan",
+    "institution": "Borealis AI",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Yeo Chan Yoon",
+    "institution": "Jeju National University",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Yi Ding",
+    "institution": "University of Tennessee, Knoxville",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Yi Ding",
+    "institution": "Purdue University",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Yi Shang",
+    "institution": "University of Missouri",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Yi Shen",
+    "institution": "China Unicom Communications Group Co.,Ltd",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Yi Sui",
+    "institution": "Layer6 AI",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Yi Yu",
+    "institution": "New York University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Yian Wang",
+    "institution": "National University of Singapore",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Yichao Wu",
+    "institution": "SenseTime Group Limited",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Yifan Yang",
+    "institution": "Alibaba Group",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Yifan Yang",
+    "institution": "Shanghai Jiaotong University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Yifei Song",
+    "institution": "University of Lorraine",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Yifei Xu",
+    "institution": "Microsoft",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Yifeng He",
+    "institution": "University of California, Davis",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Yihong Pan",
+    "institution": "Nankai University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Yijie Xu",
+    "institution": "Hong Kong University of Science and Technology (Guangzhou)",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Yilei Jiang",
+    "institution": "The Chinese University of Hong Kong",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Yilin Wang",
+    "institution": "Zhejiang Normal University",
+    "reviewed": "6",
+    "recognized": "1",
+    "percentage": "16"
+  },
+  {
+    "name": "Yilong Chen",
+    "institution": "Institute of Information Engineering, Chinese Academy of Sciences",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Yiming Ren",
+    "institution": "Tsinghua University",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Yiming Zhang",
+    "institution": "Zhejiang University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Ying Liu",
+    "institution": "Tsinghua University, Tsinghua University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Yingchen Zhang",
+    "institution": "Institute of Computing Technology, Chinese Academy of Sciences",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Yinghan Shen",
+    "institution": "Institute of Computing Technology, Chinese Academy of Sciences",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Yinghao Zhu",
+    "institution": "The University of Hong Kong",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Yingqian Cui",
+    "institution": "Michigan State University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Yingqiang Gao",
+    "institution": "University of Zurich",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Yinheng Li",
+    "institution": "Microsoft",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Yinqian Zhang",
+    "institution": "Southern University of Science and Technology",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Yiqun Sun",
+    "institution": "MTRI",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Yiran Chen",
+    "institution": "Duke University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Yiran Wang",
+    "institution": "University of Sydney, University of Sydney",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Yishuo Cai",
+    "institution": "Peking University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Yiwen Yin",
+    "institution": "Tsinghua University",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Yixin Ji",
+    "institution": "Soochow University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Yixin Su",
+    "institution": "Huazhong University of Science and Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Yixing Li",
+    "institution": "The Chinese University of Hong Kong",
+    "reviewed": "2",
+    "recognized": "1",
+    "percentage": "50"
+  },
+  {
+    "name": "Yiyang Feng",
+    "institution": "State University of New York at Stony Brook",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Yize Zhao",
+    "institution": "University of British Columbia",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Yongfeng Huang",
+    "institution": "The Chinese University of Hong Kong",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Yongtai Liu",
+    "institution": "Korea Advanced Institute of Science & Technology",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Youngsik Yun",
+    "institution": "Dongguk University",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Yu Pan",
+    "institution": "Kyushu University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Yuanjie Lyu",
+    "institution": "Alibaba Group",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Yuanjie Shi",
+    "institution": "Washington State University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Yubo Xie",
+    "institution": "Oxford Suzhou Centre for Advanced Research",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Yuchen Ge",
+    "institution": "Meituan",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Yuchen Han",
+    "institution": "Shandong University",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Yudong Li",
+    "institution": "Tsinghua University, Tsinghua University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Yudong Wang",
+    "institution": "Tsinghua University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Yue Dai",
+    "institution": "University of Melbourne",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Yue Wang",
+    "institution": "Peking University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Yuekai Huang",
+    "institution": "Institute of Software Chinese Academy of Sciences",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Yueling Zhang",
+    "institution": "East China Normal University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Yuepeng Hu",
+    "institution": "Facebook",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Yufeng Li",
+    "institution": "Queen Mary, University of London",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Yuhang Wu",
+    "institution": "Tsinghua University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Yuhuan Lu",
+    "institution": "Macao Polytechnic University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Yuji Matsumoto",
+    "institution": "Tohoku University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Yujie Zhang",
+    "institution": "Zhejiang University",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Yujiong Shen",
+    "institution": "Fudan University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Yujun Wang",
+    "institution": "University of Munich, Ludwig-Maximilians-Universit\u00e4t M\u00fcnchen",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Yukun Cao",
+    "institution": "Shanghai University of Electric Power",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Yun Chen",
+    "institution": "Shanghai University of Finance and Economics",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Yunbei Zhang",
+    "institution": "Google",
+    "reviewed": "1",
+    "recognized": "1",
+    "percentage": "100"
+  },
+  {
+    "name": "Yunfan Zhang",
+    "institution": "Columbia University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Yunshi Lan",
+    "institution": "East China Normal University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Yunxiao Zhao",
+    "institution": "Singapore University of Technology and Design",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Yupian Lin",
+    "institution": "School of Future Technology, South China University of Technology",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Yupu Hao",
+    "institution": "Institute of automation, Chinese academy of science, Chinese Academy of Sciences",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Yuqing Ma",
+    "institution": "Beijing University of Aeronautics and Astronautics",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Yuto Nishida",
+    "institution": "Future Corporation",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Yutong Song",
+    "institution": "University of California, Irvine",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Yuval Elovici",
+    "institution": "Ben Gurion University of the Negev, Technion",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Yuxin Huang",
+    "institution": "Yunnan Key Laboratory of Artificial Intelligence",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Yuxing Han",
+    "institution": "Tsinghua University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Yuzhe Liang",
+    "institution": "Shanghai Jiaotong University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Zan Wang",
+    "institution": "Tianjin University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Ze Liu",
+    "institution": "University of Science and Technology of China",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Zecheng Tang",
+    "institution": "Soochow University",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Zeguan Xiao",
+    "institution": "Shanghai University of Finance and Economics",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Zhangze Chen",
+    "institution": "Zhejiang Normal University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Zhejian Zhou",
+    "institution": "University of Southern California",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Zhen-Hua Ling",
+    "institution": "University of Science and Technology of China",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Zheng Yuan",
+    "institution": "Universit\u00e9 d'Aix-Marseille",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Zheng Chu",
+    "institution": "Harbin Institute of Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Zheng Yuan",
+    "institution": "Hong Kong Polytechnic University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Zhenghao Herbert Zhou",
+    "institution": "Yale University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Zhengyang Shan",
+    "institution": "Boston University, Boston University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Zhenjiang Mao",
+    "institution": "University of Florida",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Zhenlong Dai",
+    "institution": "Zhejiang University",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Zhensu Sun",
+    "institution": "The Hong Kong University of Science and Technology",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Zhenxing Qian",
+    "institution": "Fudan University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Zhenyu Wu",
+    "institution": "King Abdullah University of Science and Technology",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Zheqi He",
+    "institution": "Beijing Academy of Artificial Intelligence",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Zherui Li",
+    "institution": "Nanyang Technological University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Zheyuan Yang",
+    "institution": "Tongji University",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Zhi Zheng",
+    "institution": "University of Science and Technology of China",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Zhifan Sun",
+    "institution": "Leibniz Institut f\u00fcr Bildungsforschung und Bildungsinformation",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Zhijun Yin",
+    "institution": "Vanderbilt University Medical Center",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Zhikang Chen",
+    "institution": "University of Oxford",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Zhiming Luo",
+    "institution": "Xiamen University",
+    "reviewed": "3",
+    "recognized": "1",
+    "percentage": "33"
+  },
+  {
+    "name": "Zhirui Chen",
+    "institution": "Macao Polytechnic University",
+    "reviewed": "10",
+    "recognized": "1",
+    "percentage": "10"
+  },
+  {
+    "name": "Zhivar Sourati",
+    "institution": "University of Southern California",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Zhiwei Zhang",
+    "institution": "Pennsylvania State University",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Zhiwen Mo",
+    "institution": "Imperial College London",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Zhixiong Zhao",
+    "institution": "Peking University",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Zhonghang Li",
+    "institution": "University of Hong Kong",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Zhuo Lu",
+    "institution": "University of South Florida",
+    "reviewed": "4",
+    "recognized": "1",
+    "percentage": "25"
+  },
+  {
+    "name": "Zichen Tang",
+    "institution": "Beijing University of Posts and Telecommunications",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Zikai Zhang",
+    "institution": "University of Nevada, Reno",
+    "reviewed": "8",
+    "recognized": "1",
+    "percentage": "12"
+  },
+  {
+    "name": "Zilei Wang",
+    "institution": "University of Science and Technology of China",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Zipeng Sun",
+    "institution": "McGill University, McGill University",
+    "reviewed": "7",
+    "recognized": "1",
+    "percentage": "14"
+  },
+  {
+    "name": "Ziyang Huang",
+    "institution": "Institute of automation, Chinese academy of science, Chinese Academy of Sciences",
+    "reviewed": "9",
+    "recognized": "1",
+    "percentage": "11"
+  },
+  {
+    "name": "Ziyu Zhao",
+    "institution": "Arizona State University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  },
+  {
+    "name": "Zongzhang Zhang",
+    "institution": "Nanjing University",
+    "reviewed": "5",
+    "recognized": "1",
+    "percentage": "20"
+  }
+]
